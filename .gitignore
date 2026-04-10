@@ -1,0 +1,14 @@
+# 编译生成的中间文件
+*.o
+
+# 可执行文件
+ex-tree
+extree
+
+# Debian 打包产生的目录和文件
+extree_*/
+*.deb
+
+# Man Page 临时文件
+extree.1
+*.gz

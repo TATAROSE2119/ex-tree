@@ -1,0 +1,19 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-O2",
+      "-g",
+      "-pthread",
+      "-c",
+      "-o",
+      "ex-tree.o",
+      "ex-tree.c"
+    ],
+    "directory": "/home/tatarose/ex-tree",
+    "file": "/home/tatarose/ex-tree/ex-tree.c",
+    "output": "/home/tatarose/ex-tree/ex-tree.o"
+  }
+]
