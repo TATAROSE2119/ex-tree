@@ -15,7 +15,7 @@ A modern, high-performance, and thread-safe alternative to the standard Linux `t
 ### Option 1: Debian/Ubuntu (.deb)
 Clone the repository and build the Debian package using the provided script:
 ```bash
-git clone [https://github.com/YourUsername/ex-tree.git](https://github.com/YourUsername/ex-tree.git)
+git clone https://github.com/TATAROSE2119/ex-tree.git
 cd ex-tree
 ./build_deb.sh
 sudo apt install ./extree_1.0-1_amd64.deb
