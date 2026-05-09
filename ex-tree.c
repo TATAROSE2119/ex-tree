@@ -1,3 +1,8 @@
+#if defined(__APPLE__)
+#define _DARWIN_C_SOURCE
+#endif
+#define _DEFAULT_SOURCE
+
 #include <dirent.h>
 #include <getopt.h>
 // #include <magic.h>

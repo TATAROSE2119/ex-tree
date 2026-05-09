@@ -12,3 +12,6 @@ extree_*/
 # Man Page 临时文件
 extree.1
 *.gz
+
+# macOS
+.DS_Store
